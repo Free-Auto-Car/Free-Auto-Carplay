@@ -6,9 +6,9 @@
 
 ## 下载
 
-所有版本都在 [Releases](https://github.com/Free-Auto-Car/Free-Auto-Carplay/releases) 页面，最新正式版为 **v1.4.9**。
+所有版本都在 [Releases](https://github.com/Free-Auto-Car/Free-Auto-Carplay/releases) 页面，最新正式版为 **v1.5.0**。
 
-安装包为 32 位（`armeabi-v7a`），适用于 Android 4.0–9 的车机。旧版车机装不上或黑屏时，先升级到最新版本再试。
+从 v1.5.0 起安装包含 32 位（`armeabi-v7a`）与 64 位（`arm64-v8a`）；v1.4.9 及更早只有 32 位。适用于 Android 4.0–9 的车机，旧版车机装不上或黑屏时先升级到最新版本再试。
 
 ## 支持的连接方式
 
@@ -64,12 +64,13 @@
 | v1.4.7 | 2026-11-10 | 外置蓝牙：支持 Realtek RTL8761BU |
 | v1.4.8 | 2026-11-11 | 外置蓝牙与无线：区分非正品 CSR8510 |
 | v1.4.9 | 2026-11-17 | 内置热更新外壳 |
+| v1.5.0 | 2026-11-27 | 支持 iOS 10 / iOS 12 无线 CarPlay；有线连接安全加强；声音、按键、画面修复。安装本版会清空数据，需重走引导 |
 
 每个版本的完整更新说明见对应的 Release。
 
 ## 已知限制
 
-- 只提供 32 位安装包。
+- v1.4.9 及更早只提供 32 位安装包；v1.5.0 起为 32 位 + 64 位。
 - 需要车机允许安装第三方应用，并允许自启动（部分车机会在熄火后清理后台）。
 - 无线连接依赖手机与车机在同一 Wi-Fi 下；车机 Wi-Fi 被关闭时只能走外置蓝牙或有线。
 
@@ -83,7 +84,7 @@
 
 Free Auto CarPlay brings CarPlay to Android 4.0+ car head units. It connects to an iPhone over an external USB Bluetooth receiver, the head unit's own Bluetooth, or a USB cable — no head-unit modification and no root required.
 
-- 32-bit (`armeabi-v7a`) builds for Android 4.0–9 head units.
+- 32-bit (`armeabi-v7a`) and, from v1.5.0, 64-bit (`arm64-v8a`) builds for Android 4.0–9 head units.
 - First-run wizard measures the head unit and picks the connection route for you.
 - In-app OTA updates that keep settings, pairing and wizard progress.
 - Steering-wheel key learning, single-file log export, crash logging.
